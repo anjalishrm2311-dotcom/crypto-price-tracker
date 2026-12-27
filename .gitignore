@@ -1,0 +1,42 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+credentials.json
+*.pem
+*.key
+
+# Airflow runtime files
+logs/
+data/
+output/
+airflow.db
+airflow.cfg
+
+# Private Power BI files and caches
+*.pbix
+*.pbit
+**/.pbi/
+*.abf
+
+# Generated Excel files and archives
+*.xlsx
+*.zip
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary and system files
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
